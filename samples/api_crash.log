@@ -1,0 +1,10 @@
+2026-12-18 22:10:01 INFO Starting FastAPI worker
+2026-12-18 22:10:02 DEBUG Connecting to postgres://admin:SuperSecret99@db.internal:5432/app
+2026-12-18 22:10:03 WARNING Upstream retry header Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.demoPayload
+2026-12-18 22:10:04 ERROR Request failed with GEMINI_API_KEY=AIzaSyDemoFakeKeyForTesting1234567890
+Traceback (most recent call last):
+  File "C:\app\routes.py", line 19, in get_dashboard
+    user = fetch_user(request_data)
+  File "C:\app\main.py", line 42, in fetch_user
+    return payload["profile"]["email"]
+KeyError: 'profile'
