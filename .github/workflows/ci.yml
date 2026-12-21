@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        if: hashFiles('**/*.py') != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python checks
+        if: hashFiles('**/*.py') != ''
+        run: |
+          python -m compileall -q .
+          if [ -f requirements.txt ]; then pip install -q -r requirements.txt; fi
+          if python -c "import pytest" 2>/dev/null; then
+            set +e
+            pytest -q
+            RC=$?
+            set -e
+            if [ "$RC" -ne 0 ] && [ "$RC" -ne 5 ]; then exit "$RC"; fi
+          fi
+      - name: Set up Node.js
+        if: hashFiles('package.json') != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run Node checks
+        if: hashFiles('package.json') != ''
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+          HAS_TEST=$(node -e "const s=(require('./package.json').scripts||{}).test||''; console.log(s && !s.includes('no test specified') ? 'yes' : 'no')")
+          if [ "$HAS_TEST" = "yes" ]; then npm test; else echo "No test script configured"; fi
