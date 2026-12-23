@@ -1,0 +1,1 @@
+* text=auto eol=lf\n*.ps1 text eol=crlf\n*.bat text eol=crlf\n*.cmd text eol=crlf\n*.svg text eol=lf\n*.png binary\n*.jpg binary
