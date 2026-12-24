@@ -1,0 +1,1 @@
+changelog:\n  categories:\n    - title: Enhancements\n      labels:\n        - enhancement\n    - title: Bug Fixes\n      labels:\n        - bug\n    - title: Maintenance & CI\n      labels:\n        - ci\n        - documentation\n    - title: Other Changes\n      labels:\n        - "*"
