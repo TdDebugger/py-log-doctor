@@ -1,0 +1,1 @@
+# Changelog\n\nNotable changes to this repository are documented here.\nFormat follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).\n\n## [Unreleased]\n\n### Added\n- Structured `question.yml` issue form and `SUPPORT.md` guide.\n- Automated GitHub release-notes grouping (`.github/release.yml`).
