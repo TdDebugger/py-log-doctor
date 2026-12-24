@@ -1,0 +1,1 @@
+# Code of Conduct\n\nBe respectful and constructive in issues, discussions, and pull requests.\n\n- Focus feedback on the code and technical trade-offs, not the person.\n- Keep bug reports and feature requests reproducible and on-topic.\n- Harassment, spam, or abusive behavior is not welcome.\n\nMaintainers may close or remove comments and issues that violate these expectations.
