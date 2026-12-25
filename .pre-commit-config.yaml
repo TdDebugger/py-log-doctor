@@ -1,0 +1,1 @@
+# Run `pre-commit autoupdate` to update `rev` to the latest release tag.\nrepos:\n  - repo: https://github.com/pre-commit/pre-commit-hooks\n rev: v5.0.0\n hooks:\n   - id: trailing-whitespace\n   - id: end-of-file-fixer\n   - id: check-yaml\n   - id: check-json\n   - id: check-added-large-files\n   - id: detect-private-key
