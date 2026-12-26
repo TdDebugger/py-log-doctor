@@ -1,0 +1,1 @@
+cff-version: 1.2.0\nmessage: "If you use this repository, please cite it using this metadata."\nauthors:\n  - name: "TdDebugger"\ntitle: "py-log-doctor"\ndate-released: 2026-12-26\nrepository-code: "https://github.com/TdDebugger/py-log-doctor"
