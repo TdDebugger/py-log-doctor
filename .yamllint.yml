@@ -1,0 +1,1 @@
+extends: default\n\nrules:\n  line-length:\n    max: 120\n    allow-non-breakable-words: true\n    allow-non-breakable-inline-mappings: true\n  document-start: disable\n  truthy:\n    check-keys: false
