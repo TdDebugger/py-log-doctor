@@ -1,5 +1,11 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-.env
-venv/
+__pycache__/\n*.pyc\n.pytest_cache/\n.env\nvenv/
+
+# Common OS, log, and local env files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env.local
+.env.*.local
+*.log
+*.bak
+*.swp
