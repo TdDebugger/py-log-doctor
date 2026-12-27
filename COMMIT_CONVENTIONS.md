@@ -1,0 +1,1 @@
+# Commit Conventions\n\nKeep each commit focused on one change using Conventional Commits:\n\n- `feat:` new feature or practice solution\n- `fix:` bug fix\n- `docs:` documentation updates\n- `chore:` config, templates, or repo maintenance\n- `ci:` automation, workflows, or dependency updates\n- `test:` adding or updating tests
